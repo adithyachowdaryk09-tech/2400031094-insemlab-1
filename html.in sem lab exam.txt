@@ -1,0 +1,21 @@
+import React from 'react';
+
+// Functional component that receives 'name' as a prop
+const Welcome = ({ name }) => {
+  return <h1>Welcome, {name}!</h1>;
+};
+
+// Example usage with different names
+const App = () => {
+  const students = ['Deepak', 'Aisha', 'Carlos'];
+
+  return (
+    <div>
+      {students.map((student) => (
+        <Welcome key={student} name={student} />
+      ))}
+    </div>
+  );
+};
+
+export default App;
